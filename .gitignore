@@ -1,0 +1,6 @@
+# Compiled binary
+/mdr
+
+# Go build/test artifacts
+*.test
+*.out
